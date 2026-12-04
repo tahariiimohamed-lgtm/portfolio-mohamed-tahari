@@ -3,117 +3,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mohamed Tahari · Portfolio</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500&display=swap">
-<style>
-:root{--canvas:#fff;--ink:#111;--on:#fff;--soft:#f5f5f5;--line:#cacacb;--line2:#e5e5e5;--mute:#707072;--l1:46%;--l2:20%;
---dp:'Bebas Neue','Impact','Arial Narrow',sans-serif;--bd:'Inter','Helvetica Neue',Helvetica,Arial,sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--canvas:#111;--ink:#fff;--on:#111;--soft:#1c1c1e;--line:#39393b;--line2:#2a2a2c;--mute:#9e9ea0;color-scheme:dark}}
-:root[data-theme="dark"]{--canvas:#111;--ink:#fff;--on:#111;--soft:#1c1c1e;--line:#39393b;--line2:#2a2a2c;--mute:#9e9ea0;color-scheme:dark}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--bd);font-weight:400;font-size:16px;line-height:1.5}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--canvas);z-index:30}
-a{color:inherit;text-decoration:none}
-.util{background:var(--soft);height:36px;display:flex;justify-content:flex-end;align-items:center;gap:16px;padding:0 clamp(16px,4vw,48px);font-size:12px;font-weight:500}
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--canvas);box-shadow:inset 0 -1px 0 var(--line2);display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 clamp(16px,4vw,48px)}
-.logo{font-family:var(--dp);font-size:30px;letter-spacing:.02em;line-height:1}
-.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;height:100%}
-.nav li a{display:flex;align-items:center;height:100%;font-weight:500;border-bottom:2px solid transparent}
-.nav li a.on{border-color:var(--ink)}
-@media(max-width:760px){.nav ul{display:none}}
-.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 32px;border-radius:30px;font-weight:500;font-size:16px;background:var(--ink);color:var(--on);border:0;cursor:pointer}
-.btn.sm{height:40px;padding:0 20px;font-size:14px}
-.btn.img{background:#fff;color:#111;height:44px;padding:0 24px}
-.btn:active{transform:scale(.95);opacity:.6}
-.pad{padding:0 clamp(16px,4vw,48px)}
-.wrap{max-width:1440px;margin:0 auto}
-.camp{position:relative;display:flex;align-items:flex-end;color:#fff;overflow:hidden;
-background:radial-gradient(circle at 70% 25%,hsl(var(--h) 45% 38%),transparent 55%),linear-gradient(160deg,hsl(var(--h) 35% 22%),#0c0c0c)}
-.camp h2,.camp h1{font-family:var(--dp);font-weight:400;text-transform:uppercase;line-height:.9;margin:0;font-size:clamp(48px,8vw,96px)}
-.camp .in{padding:clamp(20px,4vw,48px);display:flex;flex-direction:column;gap:24px;align-items:flex-start}
-.camp small{position:absolute;top:16px;right:20px;font-size:12px;opacity:.6}
-.hero{min-height:min(78vh,720px)}
-.sec{margin-top:48px}
-.sec h3{font-weight:500;font-size:24px;line-height:1.2;margin:0 0 24px;text-transform:uppercase}
-@media(min-width:760px){.sec h3{font-size:32px}}
-.hd{display:flex;justify-content:space-between;align-items:baseline}
-.hd span{font-size:14px;color:var(--mute);font-weight:500}
-.ds{margin:-8px 0 24px;max-width:640px;color:var(--mute)}
-.rail{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.rail .camp{flex:0 0 min(72%,340px);aspect-ratio:4/5;scroll-snap-align:start}
-@media(min-width:1024px){.rail .camp{flex:1 0 0}}
-.rail .camp .in{width:100%;gap:14px}
-.rail .camp h2{font-size:clamp(40px,4vw,56px)}
-.grid{display:grid;gap:8px;grid-template-columns:repeat(var(--c),1fr)}
-@media(max-width:1023px){.grid{grid-template-columns:repeat(min(var(--c),2),1fr)}}
-.card{display:block;background:var(--canvas)}
-.img{position:relative;background:var(--soft);display:grid;place-items:center;color:var(--mute);font-size:14px;font-weight:500}
-.r45{aspect-ratio:4/5}.r11{aspect-ratio:1}.r43{aspect-ratio:4/3}.r916{aspect-ratio:9/16}
-.img i{position:absolute;inset:0;margin:auto;width:48px;height:48px;border-radius:50%;background:var(--ink)}
-.img i::after{content:"";position:absolute;inset:0;margin:auto;width:0;height:0;border-left:13px solid var(--on);border-block:8px solid transparent;transform:translateX(2px)}
-.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px;background:hsl(var(--h) 40% 45%)}
-.card .m{padding-top:8px}
-.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.car{margin-top:48px;border-top:1px solid var(--line);padding-top:24px}
-.feat{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:clamp(16px,4vw,48px);align-items:center;background:var(--soft);padding:16px;margin-bottom:8px}
-.fv video{width:100%;aspect-ratio:9/16;display:block;background:#000;object-fit:cover}
-.ft h4{font-family:var(--dp);font-weight:400;font-size:clamp(40px,6vw,80px);line-height:.9;text-transform:uppercase;margin:14px 0 12px}
-.ft p{color:var(--mute);max-width:440px;margin:0}
-.pill{display:inline-block;border:1px solid var(--line);background:var(--canvas);padding:4px 12px;border-radius:30px;font-size:12px;font-weight:500}
-@media(max-width:700px){.feat{grid-template-columns:1fr}.fv{max-width:320px}}
-.car-s{margin-top:48px;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
-.car-s h4{font-weight:500;font-size:24px;text-transform:uppercase;margin:0;line-height:1.2}
-.car-s span{font-size:14px;color:var(--mute);font-weight:500}
-.car-s+.car{margin-top:16px;border-top:0;padding-top:0}
-.car-h{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px;margin-bottom:16px}
-.car-h b{font-weight:500;font-size:24px;line-height:1.2}
-.car-h p{margin:4px 0 0;color:var(--mute);font-size:14px;max-width:560px}
-.car-h span{font-size:14px;color:var(--mute);font-weight:500}
-.car-v{position:relative}
-.car-t{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.car-t::-webkit-scrollbar{display:none}
-.sl{flex:0 0 min(78%,340px);aspect-ratio:3/4;scroll-snap-align:start;position:relative;background:var(--soft)}
-.sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.sl b{font-family:var(--dp);font-weight:400;font-size:56px;line-height:.9;text-transform:uppercase}
-.sl small{position:absolute;top:12px;right:14px;font-size:12px;opacity:.7}
-.ar{position:absolute;top:50%;margin-top:-20px;width:40px;height:40px;border-radius:50%;border:0;background:var(--canvas);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;box-shadow:inset 0 0 0 1px var(--line)}
-.ar.l{left:8px}.ar.r{right:8px}
-.ar:active{transform:scale(.95);opacity:.6}
-.dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
-.dots i{width:8px;height:8px;border-radius:50%;background:var(--line);cursor:pointer}
-.dots i.on{background:var(--ink)}
-.grid.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.grid.row::-webkit-scrollbar{display:none}
-.grid.row .card{flex:0 0 62%;scroll-snap-align:start}
-@media(min-width:640px){.grid.row .card{flex:0 0 34%}}
-@media(min-width:1024px){.grid.row .card{flex:1 0 0;min-width:0}}
-.card b{display:block;font-weight:500}
-.card small{display:block;color:var(--mute);font-size:14px;font-weight:500;line-height:1.5}
-.badge{position:absolute;top:12px;left:12px;background:var(--canvas);border:1px solid var(--line);border-radius:30px;padding:4px 12px;font-size:12px;font-weight:500;color:var(--ink)}
-.cgrid{display:grid;gap:8px;grid-template-columns:1fr 1fr}
-.cgrid .camp:first-child{grid-column:1/-1;aspect-ratio:21/9;min-height:300px}
-.cgrid .camp:not(:first-child){aspect-ratio:16/10;min-height:260px}
-@media(max-width:700px){.cgrid{grid-template-columns:1fr}}
-.cc{margin-top:48px;background:var(--ink);color:var(--on);padding:clamp(24px,5vw,64px);display:flex;flex-direction:column;gap:24px;align-items:flex-start}
-.cc h2{font-family:var(--dp);font-weight:400;text-transform:uppercase;font-size:clamp(48px,8vw,96px);line-height:.9;margin:0}
-.cc .btn{background:var(--on);color:var(--ink)}
-.note{margin-top:24px;font-size:14px;color:var(--mute);background:var(--soft);padding:12px 16px}
-footer{margin-top:48px;border-top:1px solid var(--line);padding-top:32px}
-.cols{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
-.cols b{display:block;font-weight:500;margin-bottom:12px}
-.cols a{display:block;font-size:14px;font-weight:500;color:var(--mute);line-height:2}
-.fine{border-top:1px solid var(--line2);margin-top:32px;padding:16px 0 32px;font-size:9px;font-weight:500;color:var(--mute);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-
-.cgrid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
-@media(max-width:900px){.cgrid3{grid-template-columns:1fr;max-width:420px}}
-.cx .sl{flex:0 0 100%}
-.cx .cnt{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:500;padding:4px 10px;border-radius:30px;z-index:2}
-.cx .cm{margin-top:12px}
-.cx .cm b{display:block;font-weight:500;font-size:20px;line-height:1.2}
-.cx .cm p{margin:4px 0 12px;color:var(--mute);font-size:14px}
-.cx .dots{margin-top:12px}
-.feat{margin-top:24px}
-</style></head><body>
+<link rel="stylesheet" href="css/style.css">
+</head><body>
 <div class="util"><a href="https://www.instagram.com/tahariimohamed/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/mohamed-tahari-016720260/" target="_blank" rel="noopener">LinkedIn</a><a href="#contact">Contact</a></div>
 <header class="nav"><a class="logo" href="#top">M. TAHARI</a>
 <ul id="nv"><li><a href="#cm">Social media</a></li><li><a href="#design">Design</a></li><li><a href="#photo">Photography</a></li></ul>
@@ -121,45 +12,9 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-top:32px}
 <main id="top"><div class="wrap">
 <div class="camp hero" style="--h:215"><div class="in"><h1>From pitch<br>to screen</h1><a class="btn img" href="#domaines">View my work</a></div></div>
 <div class="pad"><div id="app"></div>
-<div class="cc" id="contact"><h2>Let’s work together</h2><p style="margin:0;max-width:480px">Coverage, visuals or a concept to create for your media outlet or event.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="mailto:tahari@foot24.tn">tahari@foot24.tn</a><a class="btn" href="https://www.instagram.com/tahariimohamed/" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.linkedin.com/in/mohamed-tahari-016720260/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="cc" id="contact"><h2>Let’s work together</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="mailto:tahari@foot24.tn">tahari@foot24.tn</a><a class="btn" href="https://www.instagram.com/tahariimohamed/" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.linkedin.com/in/mohamed-tahari-016720260/" target="_blank" rel="noopener">LinkedIn</a></div></div>
 <footer><div class="cols"><div><b>Portfolio</b><a href="#cm">Social media</a><a href="#design">Design</a><a href="#photo">Photography</a></div><div><b>Contact</b><a href="mailto:tahari@foot24.tn">tahari@foot24.tn</a><a href="https://www.instagram.com/tahariimohamed/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/mohamed-tahari-016720260/" target="_blank" rel="noopener">LinkedIn</a></div><div><b>Media</b><a>Foot24</a><a>Sports24</a></div></div>
 <div class="fine"><span>© 2026 Mohamed Tahari</span><span>Tunisia</span></div></footer></div></div></main>
-<script>
-var IM={"cm": [{"s": "img-01.jpg", "t": "Djokovic, Olympic champion", "b": "Sports24 · Paris 2024 Olympics"}, {"s": "img-02.jpg", "t": "Barça under Flick: the scores", "b": "Foot24 · FC Barcelona"}, {"s": "img-03.jpg", "t": "Matchday: Egypt – Tunisia", "b": "Foot24 · National team"}, {"s": "img-04.jpg", "t": "Today’s match schedule", "b": "Foot24 · League"}, {"s": "img-05.jpg", "t": "The best Barça XI of all time", "b": "Foot24 · Trending"}, {"s": "img-06.jpg", "t": "Dembélé, 2025 Ballon d’Or winner", "b": "Foot24 · Announcement"}], "design": [{"s": "img-07.jpg", "t": "Champions League final", "b": "Poster · Arsenal – PSG"}, {"s": "img-08.jpg", "t": "Spain, world champions", "b": "Poster · World Cup"}, {"s": "img-09.jpg", "t": "Gracias, Leo", "b": "Tribute · Messi"}, {"s": "img-10.jpg", "t": "Cup champions", "b": "Poster · Espérance de Tunis"}], "photo": [{"s": "img-11.jpg", "t": "Stade Tunisien – Club Africain", "b": "Photo report"}, {"s": "img-12.jpg", "t": "A match in action", "b": "Photo report"}, {"s": "img-13.jpg", "t": "Tunisia before kick-off", "b": "National team"}, {"s": "img-14.jpg", "t": "A jump serve", "b": "Volleyball"}, {"s": "img-15.jpg", "t": "Pure Handball", "b": "Handball"}]};
-var CS=[{"t": "Hervé Renard", "d": "8 slides · A portrait of the coach: career, African titles and World Cup feats.", "u": "https://www.instagram.com/p/DZp022njMAn/", "s": [{"s": "img-16.jpg", "a": "Le Renard"}, {"s": "img-17.jpg", "a": "Hervé Renard"}, {"s": "img-18.jpg", "a": "Profile: birth and coaching licence"}, {"s": "img-19.jpg", "a": "4 African national teams coached"}, {"s": "img-20.jpg", "a": "2 Africa Cup of Nations won"}, {"s": "img-21.jpg", "a": "Best coach in Africa"}, {"s": "img-22.jpg", "a": "2018: Morocco back at the World Cup"}, {"s": "img-23.jpg", "a": "2022: Saudi Arabia beat Argentina"}]}, {"t": "Ons Jabeur", "d": "11 slides · The first Arab and African woman to reach a Wimbledon final.", "u": "https://www.instagram.com/p/DaKzwqujOEG/", "s": [{"s": "img-24.jpg", "a": "Ons Jabeur · slide 1"}, {"s": "img-25.jpg", "a": "Ons Jabeur · slide 2"}, {"s": "img-26.jpg", "a": "Ons Jabeur · slide 3"}, {"s": "img-27.jpg", "a": "Ons Jabeur · slide 4"}, {"s": "img-28.jpg", "a": "Ons Jabeur · slide 5"}, {"s": "img-29.jpg", "a": "Ons Jabeur · slide 6"}, {"s": "img-30.jpg", "a": "Ons Jabeur · slide 7"}, {"s": "img-31.jpg", "a": "Ons Jabeur · slide 8"}, {"s": "img-32.jpg", "a": "Ons Jabeur · slide 9"}, {"s": "img-33.jpg", "a": "Ons Jabeur · slide 10"}, {"s": "img-34.jpg", "a": "Ons Jabeur · slide 11"}]}, {"t": "Tunisian stadiums", "d": "10 slides · A tour of the league’s stadiums and the clubs that play in them.", "u": "https://www.instagram.com/p/Db6azGGHG5p/", "s": [{"s": "img-35.jpg", "a": "Olympic Stadium of Radès"}, {"s": "img-36.jpg", "a": "Olympic Stadium of Sousse"}, {"s": "img-37.jpg", "a": "Taïeb-Mehiri Stadium"}, {"s": "img-38.jpg", "a": "Abdelaziz-Chtioui Stadium"}, {"s": "img-39.jpg", "a": "Mustapha-Ben-Jannet Stadium"}, {"s": "img-40.jpg", "a": "Boujemaa-Kmiti Stadium"}, {"s": "img-41.jpg", "a": "Hédi-Enneifer Stadium"}, {"s": "img-42.jpg", "a": "Chedly-Zouiten Stadium"}, {"s": "img-43.jpg", "a": "15 October Stadium"}, {"s": "img-44.jpg", "a": "Hammam Lif Municipal Stadium"}]}];
-
-var FEAT='<div class="feat"><div class="fv"><video src="video-45.mp4" poster="img-46.jpg" autoplay muted loop playsinline controls preload="metadata"></video></div><div class="ft"><span class="pill">Featured reel</span><h4>Behind the scenes of a shoot</h4><p>A reel shot on the pitch: the photographer’s eye, camera in hand, before capturing the match.</p></div></div>';
-var CAR='<div class="car-s"><h4>Carousels</h4></div><div class="cgrid3">';
-CS.forEach(function(c){
- CAR+='<div class="cx"><div class="car-v"><span class="cnt"></span><div class="car-t">';
- c.s.forEach(function(x){CAR+='<div class="sl"><img src="'+x.s+'" alt="'+x.a+'"></div>';});
- CAR+='</div><button class="ar l pv" aria-label="Previous">‹</button><button class="ar r nx" aria-label="Next">›</button></div><div class="dots"></div><div class="cm"><b>'+c.t+'</b><p>'+c.d+'</p><a class="btn sm" href="'+c.u+'" target="_blank" rel="noopener">View on Instagram ↗</a></div></div>';
-});
-CAR+='</div>';
-var S=[
-{id:"cm",t:"Social media",d:"Day-to-day management of the Foot24 and Sports24 platforms: publishing schedule, storytelling, carousels and performance tracking, to keep the community engaged.",s:"",c:6,row:1},
-{id:"design",t:"Design",s:"",c:4},
-{id:"photo",t:"Photography",s:"",c:5,row:1}];
-var D=[["Social media","cm",215],["Design","design",10],["Photography","photo",120]];
-var h='<section class="sec" id="domaines"><div class="hd"><h3>Disciplines</h3></div><div class="rail">';
-D.forEach(function(d){h+='<div class="camp" style="--h:'+d[2]+'"><div class="in"><h2>'+d[0]+'</h2><a class="btn img" href="#'+d[1]+'">View</a></div></div>';});
-h+='</div></section>';
-S.forEach(function(x){
- h+='<section class="sec" id="'+x.id+'"><div class="hd"><h3>'+x.t+'</h3><span>'+x.s+'</span></div>'+(x.d?'<p class="ds">'+x.d+'</p>':'')+'<div class="grid'+(x.row?' row':'')+'" style="--c:'+x.c+'">';
- IM[x.id].forEach(function(I){h+='<div class="card"><div class="img r45"><img src="'+I.s+'" alt="'+I.t+'"></div><div class="m"><b>'+I.t+'</b><small>'+I.b+'</small></div></div>';});
- h+='</div>'+(x.id=="cm"?CAR:'')+(x.id=="photo"?FEAT:'')+'</section>';});
-document.getElementById("app").innerHTML=h;
-document.querySelectorAll(".cx").forEach(function(c){
- var T=c.querySelector(".car-t"),DT=c.querySelector(".dots"),SL=T.children,N=c.querySelector(".cnt");
- for(var q=0;q<SL.length;q++){DT.innerHTML+='<i></i>';}
- function st(){return SL[0].offsetWidth;}
- function up(){var k=Math.round(T.scrollLeft/st());if(k>SL.length-1)k=SL.length-1;N.textContent=(k+1)+'/'+SL.length;[].forEach.call(DT.children,function(d,i){d.classList.toggle("on",i===k);});}
- T.addEventListener("scroll",up,{passive:true});up();
- c.querySelector(".nx").onclick=function(){T.scrollBy({left:st(),behavior:"smooth"});};
- c.querySelector(".pv").onclick=function(){T.scrollBy({left:-st(),behavior:"smooth"});};
- [].forEach.call(DT.children,function(d,i){d.onclick=function(){T.scrollTo({left:i*st(),behavior:"smooth"});};});
-});
-var L=[].slice.call(document.querySelectorAll("#nv a")),Z=L.map(function(a){return document.querySelector(a.getAttribute("href"));});
-function sp(){var y=window.scrollY+120,k=-1;Z.forEach(function(e,i){if(e&&e.offsetTop<=y)k=i;});L.forEach(function(a,i){a.classList.toggle("on",i===k);});}
-addEventListener("scroll",sp,{passive:true});sp();
-</script></body></html>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Poster full view"><button class="x" aria-label="Close">✕</button><button class="lp" aria-label="Previous">‹</button><img alt=""><button class="ln" aria-label="Next">›</button><div class="cap"></div></div>
+<script src="js/main.js"></script>
+</body></html>
